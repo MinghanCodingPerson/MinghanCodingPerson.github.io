@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Store</title>
+    <style>
+        body {
+            margin: 0;
+            overflow-y: scroll;
+            overflow-x: hidden;
+        }
+        #container {
+            width: 100%;
+            height: 200vh;
+            background-color: rgba(214, 214, 214, 0.75);
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: flex;
+        }
+        #category_container {
+            width: 90%;
+            height: 100vh;
+            position: absolute;
+            top: 5%;
+            left: 50%;
+            transform: translate(-50%, 0);
+            display: flex;
+            flex-wrap: wrap;
+        }
+        #top_bar {
+            width: 100vw;
+            height: 10vh;
+            background-color: rgb(48, 193, 255);
+            font-family: fantasy;
+            font-size: 2rem;
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: flex;
+            flex-wrap: nowrap;
+            flex-basis: 100vw;
+            align-items: center;
+            justify-content: center;
+            z-index: 1;
+        }
+        a {
+            text-decoration: underline;
+            text-decoration-color: transparent;
+        }
+        #back {
+            color: black;
+        }
+        .categories {
+            width: 7.5rem;
+            height: 11.25rem;
+            z-index: 0;
+        }
+        .images {
+            width: 7.5rem;
+            height: 7.5rem;
+        }
+        .descs {
+            width: 7.5rem;
+            height: 3.25rem;
+        }
+        #vocaloid_stickers {
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            position: absolute;
+            top: 5%;
+            left: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="top_bar">
+            <a href="navbar.html">
+                <div id="back">
+                    Back to Navigation
+                </div>
+            </a>
+        </div>
+        <div id="category_container">
+            <div id="vocaloid_stickers" class="categories">
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>

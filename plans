@@ -1,0 +1,43 @@
+For index and back_index.html:
+    have the about page (scrollbar) below the main screen (out of view)
+
+If Navigation Bar is opened: (Optional for logical smoothness)
+    have the about page (scrollbar) below the navigation bar page
+
+    If "About Us" on navbar.html is clicked:
+        have the page go from navbar.html ---> navbar_about.html
+        (As like a transition, repeated clicks repeat the same entrance transition sequence)
+    
+For store.html:
+    Have the individual div boxes (ex: #vocaloid_stickers) do a zoom transition (scaling the image) into the next page (store.html ---> vocaloid_stickers.html) with the same background color palette
+    + (Optional): Separate items fade in + (Slight) drop down about 0.5s - 1s after page is loaded
+
+    To navigate back to navigation bar:
+
+    From individual stores:
+    example_stickers.html ---> transitions to back_store.html
+        from there: back_store.html ---> back_navbar.html
+    
+    From main store:
+    store.html (or) back.store.html ---> back_navbar.html
+
+For printer.html:
+    Option 1: Make it navigate directly to membership access (payment_screen.html)
+
+    Option 2: Have an actual "self design/paste printer" page with the finalized "print" button being a locked button (navigates to payment_screen.html)
+
+Additional Details:
+    For any page with the about section, have indicators at the bottom of the screen that there is more content to the page
+
+
+Where I left off in class:
+    started working on the revamped store page. Finished its navbar and main container. Have to import everything from store2.html into store.html.
+    After that, work on animations for both store.html and back_store.html.
+        (navbar.html ---> store.html | back_navbar.html ---> store.html)
+        (example_sticker.html ---> back_store.html)
+            For back_store.html:
+                Simplified:
+                Find a way to transition into the main store page from a certain area
+
+                Complicated:
+                Make invidual back_store.html's for individual category pages (Might take a little while longer, as all animations are slightly different)

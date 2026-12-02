@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Store</title>
+    <style>
+        body {
+            min-width: 100vw;
+            min-height: 100vh;
+            background-image: url(https://c4.wallpaperflare.com/wallpaper/825/815/706/hoonigan-ken-block-collage-artwork-sticker-bomb-hd-wallpaper-preview.jpg);
+            background-repeat: norepeat;                    /* Ensures img doesn't repeat as user scrolls */
+            background-position: center;                    /* Centers img */
+            background-size: cover;                         /* Scales img to cover screen */
+            background-attachment: fixed;                   /* Keeps the background fixed while user scrolls */
+            overflow: hidden;
+        }
+        .nav_offset {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: indigo;
+            font-family: sans-serif;
+            font-size: 1rem;
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: center;
+            padding: 1rem;
+        }
+        .home_button_navbar {
+            color: #ebebeb;
+            text-decoration: none;
+        }
+        .home_button_navbar {
+            margin-right: auto; 
+        }
+        #store_container {
+            background-color: rgba(255, 255, 255, 0.75);
+            position: absolute;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;                    /*Wraps the flexboxes to another row when one is filled. Must establish max and min growth as well as base properties*/
+            top: 20%;
+            left: 50%;
+            transform: translate(-50%, 0);
+            width: 62.5rem;
+            height: 25rem;
+            padding: 2.5rem;
+            align-content: center;
+            row-gap: 2.5rem;
+        }
+        .linked_containers {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;                               /*Establishes Max Growth for all the boxes*/
+            flex-shrink: 0;                             /*Establishes Minimum Growth for all the boxes (which is zero so they don't auto shrink)*/
+            flex-basis: 11.25rem;                       /*Establihes Base values for all boxes*/
+            width: 7.5rem;
+            height: 11.25rem;
+            /*background-color: red; */
+            margin: 0;
+            align-items: center;
+        }
+        .image {
+            /*background-color: blue; */
+            width: 7.5rem;
+            height: 7.5rem;
+            overflow: hidden;
+        }
+        .desc {
+           /*background-color: green; */
+            width: 7.5rem;
+            height: 3.75rem;
+            display: flex;
+            font-size: 1.5rem;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            color: black;
+            align-items: center;
+            justify-content: center;
+        }
+        #miku {
+            position: absolute;
+            transform: translate(-50%, -50%);
+            scale: 0.25;
+        }
+        a {
+            text-decoration: underline;
+            text-decoration-color: transparent;
+        } /*Removes the underline created by links*/
+    </style>
+</head>
+<body>
+    <div id="store_container">
+        <a href="vocaloid_stickers.html" class="linked_containers" id="vocaloid_stickers">
+            <image id="vocaloid_image" class="image" src="miku.jpg">
+            </image>
+            <div id="vocaloids_desc" class="desc">
+                Vocaloids
+            </div>
+        </a>
+        <a href="car_stickers.html" class="linked_containers" id="car_stickers">
+            <image id="car_image" class="image" src="rx7_2.jpg">
+
+            </image>
+            <div id="cars_desc" class="desc">
+                Cars
+            </div>
+        </a>
+        <a href="food_stickers.html" class="linked_containers" id="food_stickers">
+            <image id="food_image" class="image" src="hamubrger.jpg">
+
+            </image>
+            <div id="food_desc" class="desc">
+                Food
+            </div>
+        </a>
+        <a href="emoji_stickers.html" class="linked_containers" id="emoji_stickers">
+            <image id="emoji_image" class="image" src="emoji.jpg">
+
+            </image>
+            <div id="emoji_desc" class="desc">
+                Emoji
+            </div>
+        </a>
+        <a href="sanrio_stickers.html" class="linked_containers" id="sanrio_stickers">
+            <image src="hellokitty.jpg" id="sanrio_image" class="image">
+
+            </image>
+            <div id="sanrio_desc" class="desc">
+                Sanrio
+            </div>
+        <a href="meme_stickers.html" class="linked_containers" id="meme_stickers">
+            <image src="ishowspeed.jpg" id="meme_image" class="image">
+
+            </image>
+            <div id="meme_desc" class="desc">
+                Meme
+            </div>
+        </a>
+        <a href="y2k_stickers.html" class="linked_containers" id="y2k_stickers">
+            <image src="y2k.jpg" id="y2k_image" class="image">
+
+            </image>
+            <div id="y2k_desc" class="desc">
+                Y2K
+            </div>
+        </a>
+        <a href="gaming_stickers.html" class="linked_containers" id="gaming_stickers">
+            <image src="minecraft.png" id="gaming_image" class="image">
+
+            </image>
+            <div id="gaming_desc" class="desc">
+                Gaming
+            </div>
+        </a>
+        <a href="anime_stickers.html" class="linked_containers" id="anime_stickers">
+            <image src="anime.jpg" id="anime_image" class="image">
+
+            </image>
+            <div id="anime_desc" class="desc">
+                Anime
+            </div>
+        </a>
+        <a href="holiday_stickers.html" class="linked_containers" id="holiday_stickers">
+            <image src="holiday.jpg" id="holiday_image" class="image">
+
+            </image>
+            <div id="holiday_desc" class="desc">
+                Holiday
+            </div>
+        </a>
+        </a>
+    </div>
+    <div id="navbar" class="nav_offset">
+        <a href="index.html" class="home_button_navbar">Home</a>
+    </div>
+</body>
+</html>
