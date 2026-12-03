@@ -23,7 +23,7 @@
             width: 90%;
             height: 100vh;
             position: absolute;
-            top: 5%;
+            top: 10%;
             left: 50%;
             transform: translate(-50%, 0);
             display: flex;
@@ -56,24 +56,95 @@
             width: 7.5rem;
             height: 11.25rem;
             z-index: 0;
+            background-color: rgba(255, 255, 255, 0.25);
+            border-radius: 10px;
         }
         .images {
             width: 7.5rem;
             height: 7.5rem;
+            border-radius: 10px;
         }
         .descs {
             width: 7.5rem;
             height: 3.25rem;
-        }
-        #vocaloid_stickers {
-            height: 100px;
-            width: 100px;
-            background-color: red;
-            position: absolute;
-            top: 5%;
-            left: 0;
             display: flex;
-            flex-wrap: wrap;
+            flex-wrap: nowrap;
+            font-size: 1.5rem;
+            color: black;
+            font-family: fantasy;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+
+
+
+        .stickers {
+            z-index: -1;
+        }
+        #logo {
+            scale: 0.1;
+            position: fixed;
+            top: 60%;
+            left: 55%;
+        }
+        #sticker1 {
+            scale: 0.5;
+            position: fixed;
+            top: 60%;
+            left: 10%;
+            transform: rotate(-25deg);
+        }
+        #sticker2 {
+            scale: 0.25;
+            position: fixed;
+            top: -10%;
+            left: 0;
+            z-index: -2;
+        }
+        #sticker3 {
+            scale: 0.5;
+            position: fixed;
+            top: 25%;
+            left: 0;
+            transform: rotate(15deg);
+            z-index: -1;
+        }
+        #sticker4 {
+            scale: 0.5;
+            position: fixed;
+            top: 10%;
+            left: 85%;
+            transform: rotate(10deg);
+        }
+        #sticker5 {
+            scale: 0.25;
+            position: fixed;
+            top: -2.5%;
+            left: 45.5%;
+            transform: rotate(-5deg);
+        }
+        #sticker6 {
+            scale: 0.25;
+            position: fixed;
+            top: 45%;
+            left: 25%;
+            transform: rotate(-15deg);
+        }
+        #sticker7 {
+            scale: 0.25;
+            position: fixed;
+            top: -5%;
+            left: 25%;
+            transform: rotate(10deg);
+        }
+        #sticker8 {
+            scale: 0.25;
+            position: fixed;
+            top: 45%;
+            left: 67.5%;
+            transform: rotate(25deg);
         }
     </style>
 </head>
@@ -87,10 +158,42 @@
             </a>
         </div>
         <div id="category_container">
-            <div id="vocaloid_stickers" class="categories">
-
-            </div>
+            <a href="vocaloid_stickers.html">
+                <div id="vocaloid_stickers" class="categories">
+                    <image src="miku2.jpg" class="images" id="miku"></image>
+                    <div id="desc1" class="descs">Vocaloids</div>
+                </div>
+            </a>
         </div>
+    </div>
+
+
+    <div id="logo" class="stickers">
+        <image src="logo.png"></image>
+    </div>
+    <div id="sticker1" class="stickers">
+        <image src="sanrio_one.jpg"></image>
+    </div>
+    <div id="sticker2" class="stickers">
+        <image src="jdm_one.jpg"></image>
+    </div>
+    <div id="sticker3" class="stickers">
+        <image src="jdm_two.png"></image>
+    </div>
+    <div id="sticker4" class="stickers">
+        <image src="y2k_one.png"></image>
+    </div>
+    <div id="sticker5" class="stickers">
+        <image src="hellokitty.jpg"></image>
+    </div>
+    <div id="sticker6" class="stickers">
+        <image src="ado.jpg"></image>
+    </div>
+    <div id="sticker7" class="stickers">
+        <image src="vyse.jpg"></image>
+    </div>
+    <div id="sticker8" class="stickers">
+        <image src="gojo.jpg"></image>
     </div>
 </body>
 </html>
