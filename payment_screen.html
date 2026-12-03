@@ -14,17 +14,14 @@
         body {
             min-width: 100vw;
             min-height: 100vh;
-            background-image: url(https://c4.wallpaperflare.com/wallpaper/825/815/706/hoonigan-ken-block-collage-artwork-sticker-bomb-hd-wallpaper-preview.jpg);
-            background-repeat: norepeat;                    /* Ensures img doesn't repeat as user scrolls */
-            background-position: center;                    /* Centers img */
-            background-size: cover;                         /* Scales img to cover screen */
-            background-attachment: fixed;                   /* Keeps the background fixed while user scrolls */
             overflow: hidden;
         }
         #container_white {
             position: relative;
             width: 100vw;
             height: 100vh;
+            display: flex;
+            z-index: 0;
         }
         .card {
             position: absolute;
@@ -51,18 +48,21 @@
             top: 30%;
             left: 15%;
             transform: rotate(-30deg);
+            display: flex;
         }
         #debit_card {
             background-color:blueviolet;
             top: 30%;
             left: 35%;
             transform: rotate(-30deg);
+            display: flex;
         }
         #rewards_points {
             background-color: blue;
             top: 30%;
             left: 55%;
             transform: rotate(-30deg);
+            display: flex;
         }
         .card:hover {
             width: 35rem;
@@ -80,9 +80,120 @@
             height: 20px;
             width: 20px;
         }
+
+
+
+
+
+
+        .stickers {
+            z-index: -5;
+        }
+        #logo {
+            scale: 0.1;
+            position: fixed;
+            top: 60%;
+            left: 55%;
+        }
+        #sticker1 {
+            scale: 0.5;
+            position: fixed;
+            top: 60%;
+            left: 10%;
+            transform: rotate(-25deg);
+        }
+        #sticker2 {
+            scale: 0.25;
+            position: fixed;
+            top: -10%;
+            left: 0;
+            z-index: -6;
+        }
+        #sticker3 {
+            scale: 0.5;
+            position: fixed;
+            top: 25%;
+            left: 0;
+            transform: rotate(15deg);
+            z-index: -5;
+        }
+        #sticker4 {
+            scale: 0.5;
+            position: fixed;
+            top: 10%;
+            left: 85%;
+            transform: rotate(10deg);
+        }
+        #sticker5 {
+            scale: 0.25;
+            position: fixed;
+            top: -2.5%;
+            left: 45.5%;
+            transform: rotate(-5deg);
+        }
+        #sticker6 {
+            scale: 0.25;
+            position: fixed;
+            top: 45%;
+            left: 25%;
+            transform: rotate(-15deg);
+        }
+        #sticker7 {
+            scale: 0.25;
+            position: fixed;
+            top: -5%;
+            left: 25%;
+            transform: rotate(10deg);
+        }
+        #sticker8 {
+            scale: 0.25;
+            position: fixed;
+            top: 45%;
+            left: 67.5%;
+            transform: rotate(25deg);
+        }
+        #corner_text {
+            width: 40vw;
+            height: 10vh;
+            font-size: 2.5rem;
+            color: black;
+            background-color: rgba(214, 214, 214, 0.75);
+            position: fixed;
+            top: 100%;
+            left: 0;
+            transform: translate(0, -100%);
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+            z-index: 5;
+            font-weight: bold;
+        }
+        #top_bar {
+            width: 100vw;
+            height: 10vh;
+            background-color: rgb(48, 193, 255);
+            font-family: fantasy;
+            font-size: 2rem;
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: flex;
+            flex-wrap: nowrap;
+            flex-basis: 100vw;
+            align-items: center;
+            justify-content: center;
+            z-index: 1;
+        }
+        a {
+            text-decoration: underline;
+            text-decoration-color: transparent;
+            color: black;
+        }
     </style>
 </head>
 <body>
+    <div id="corner_text">Membership Access Required</div>
     <div id="container_white">
         <a href="cc.html">
             <div id="credit_card" class="card">
@@ -104,6 +215,44 @@
                 <img src="house_button.png" id="image">
             </div>
         </a>
+    </div>
+
+
+    <div id="top_bar">
+        <a href="navbar.html">
+            <div id="back">
+                Back to Navigation
+            </div>
+        </a>
+    </div>
+
+
+    <div id="logo">
+        <image src="logo.png"></image>
+    </div>
+    <div id="sticker1">
+        <image src="sanrio_one.jpg"></image>
+    </div>
+    <div id="sticker2">
+        <image src="jdm_one.jpg"></image>
+    </div>
+    <div id="sticker3">
+        <image src="jdm_two.png"></image>
+    </div>
+    <div id="sticker4">
+        <image src="y2k_one.png"></image>
+    </div>
+    <div id="sticker5">
+        <image src="hellokitty.jpg"></image>
+    </div>
+    <div id="sticker6">
+        <image src="ado.jpg"></image>
+    </div>
+    <div id="sticker7">
+        <image src="vyse.jpg"></image>
+    </div>
+    <div id="sticker8">
+        <image src="gojo.jpg"></image>
     </div>
 </body>
 </html>

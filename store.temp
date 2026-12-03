@@ -1,0 +1,49 @@
+
+            <a href="emoji_stickers.html">
+                <div id="emoji_stickers" class="categories">
+                    <image id="emoji_image" class="image" src="emoji.jpg"></image>
+                    <div id="emoji_desc" class="desc">Emoji</div>
+                </div>
+            </a>
+
+            <a href="sanrio_stickers.html">
+                <div id="sanrio_stickers" class="categories">
+                    <image src="hellokitty.jpg" id="sanrio_image" class="image"></image>
+                    <div id="sanrio_desc" class="desc">Sanrio</div>
+                </div>
+            </a>
+
+            <a href="meme_stickers.html">
+                <div id="meme_stickers" class="categories">
+                    <image src="ishowspeed.jpg" id="meme_image" class="image"></image>
+                    <div id="meme_desc" class="desc">Meme</div>
+                </div>
+            </a>
+
+            <a href="y2k_stickers.html">
+                <div id="y2k_stickers" class="categories">
+                    <image src="y2k.jpg" id="y2k_image" class="image"></image>
+                    <div id="y2k_desc" class="desc">Y2K</div>
+                </div>
+            </a>
+
+            <a href="gaming_stickers.html">
+                <div id="gaming_stickers" class="categories">
+                    <image src="minecraft.png" id="gaming_image" class="image"></image>
+                    <div id="gaming_desc" class="desc">Gaming</div>
+                </div>
+            </a>
+
+            <a href="anime_stickers.html">
+                <div id="anime_stickers" class="categories">
+                    <image src="anime.jpg" id="anime_image" class="image"></image>
+                    <div id="anime_desc" class="desc">Anime</div>
+                </div>
+            </a>
+
+            <a href="holiday_stickers.html">
+                <div id="holiday_stickers" class="categories">
+                    <image src="holiday.jpg" id="holiday_image" class="image"></image>
+                    <div id="holiday_desc" class="desc">Holiday</div>
+                </div>
+            </a>

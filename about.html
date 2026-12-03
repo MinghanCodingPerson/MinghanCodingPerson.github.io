@@ -4,6 +4,126 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us</title>
+    <style>
+        body {
+            margin: 1rem;
+            background: rgba(214, 214, 214, 0.75);
+        }
+        #container {
+            background-color: rgba(214, 214, 214, 0.75);
+            width: 90vw;
+            height: 90vh;
+            overflow: hidden;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            flex-wrap: nowrap;
+            border-radius: 20px;
+        }
+        #title {
+            width: 45vw;
+            height: 20vh;
+            overflow: hidden;
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+            font-size: 3rem;
+            font-weight: bold;
+            color: black;
+            background-color: rgba(255, 255, 255, 0.75);
+            border-radius: 20px;
+        }
+        #box1 {
+            width: 45vw;
+            height: 20vh;
+            overflow: hidden;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translate(0, 0);
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: black;
+            background-color: rgba(25, 186, 255, 0.75);
+            border-radius: 20px;
+        }
+        #box2 {
+            width: 45vw;
+            height: 50vh;
+            overflow: hidden;
+            position: absolute;
+            top: 22.22%;
+            left: 0;
+            display: flex;
+            flex-wrap: nowrap;
+            font-size: 1.75rem;
+            font-weight: bold;
+            color: black;
+            background-color: rgba(25, 186, 255, 0.75);
+            border-radius: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+        #box3 {
+            width: 45vw;
+            height: 50vh;
+            overflow: hidden;
+            position: absolute;
+            top: 22.22%;
+            left: 50%;
+            display: flex;
+            flex-wrap: wrap;
+            background-color: rgba(255, 255, 255, 0.75);
+            border-radius: 20px;
+        }
+        #image {
+            scale: 0.75;
+            width: 45vw;
+            height: 45vh;
+        }
+        #ours {
+            width: 45vw;
+            height: 5vh;
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: black;
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+        }
+        #back_bar {
+            width: 90vw;
+            height: 20vh;
+            position: absolute;
+            top: 77.77%;
+            left: 0;
+            background-color: rgba(199, 199, 199, 0.75);
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+        }
+        #back {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+        a {
+            text-decoration: underline;
+            text-decoration-color: transparent;
+            color: black;
+        }
+    </style>
 </head>
 <body>
     <div id="container">
@@ -14,6 +134,22 @@
             Staff Team: Bryan, Minghan, Jayden, Kellen, Enzo, Luke, Adrian, Nate, Cooper, Cody, Jian Li
             <br>
             Our group of 11 founding fathers created Sticker Printer
+        </div>
+        <div id="box2">
+            Sticker Printer originally started as a business idea created among a group of eleven high school boys. What  initially sprouted as complaints about lack of specificity amongst sticker designs, progressed into development and eventually became what we now call "The Sticker Printer". Our aim is to listen to our customers' voices on what stickers they want by releasing monthly surveys, looking at annual best sellers among categories, and viewing what individuals insert into our custom sticker printer!
+        </div>
+        <div id="box3">
+            <div id="logo">
+                <image src="logo.png" id="image"></image>
+            </div>
+            <div id="ours">Our Logo</div>
+        </div>
+        <div id="back_bar">
+            <a href="navbar.html">
+                <div id="back">
+                    Back to Navigation
+                </div>
+            </a>
         </div>
     </div>
 </body>

@@ -7,24 +7,21 @@
     <style>
         body {
             margin: 0;
-            overflow: hidden;
         }
         #container {
             width: 100%;
-            height: 200vh;
+            height: 1000vh;
             background-color: rgba(214, 214, 214, 0.75);
             position: absolute;
             top: 0;
             left: 0;
             display: flex;
-            overflow-x: hidden;
-            overflow-y: hidden;
         }
         #category_container {
             width: 90%;
             height: 100vh;
             position: absolute;
-            top: 10%;
+            top: 1%;
             left: 50%;
             transform: translate(-50%, 0);
             display: flex;
@@ -54,35 +51,89 @@
             color: black;
         }
         .categories {
-            width: 7.5rem;
-            height: 11.25rem;
+            width: 75rem;
+            height: 18.75rem;
+            display: flex;
+            flex-wrap: nowrap;
             z-index: 0;
             background-color: rgba(255, 255, 255, 0.25);
             border-radius: 10px;
+            margin: 1rem;
         }
         .images {
-            width: 7.5rem;
-            height: 7.5rem;
+            width: 18.75rem;
+            height: 18.75rem;
             border-radius: 10px;
         }
         .descs {
-            width: 7.5rem;
-            height: 3.25rem;
+            width: 56.25rem;
+            height: 18.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            font-size: 1.5rem;
+            color: black;
+            align-items: center;
+            justify-content: center;
+        }
+        .headers {
+            width: 56.25rem;
+            height: 4rem;
+            display: flex;
+            flex-wrap: nowrap;
+            font-size: 3rem;
+            color: black;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: bold;
+            justify-content: center;
+            align-items: center;
+        }
+        .details {
+            width: 56.25rem;
+            height: 14.75rem;
             display: flex;
             flex-wrap: nowrap;
             font-size: 1.5rem;
             color: black;
-            font-family: fantasy;
-            align-items: center;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
             justify-content: center;
+            align-items: center;
+            transform: translate(0, -4rem);
+        }
+        #vocaloid_stickers {
+            background-color: rgba(15, 195, 255, 0.5);
+        }
+        #car_stickers {
+            background-color: rgba(255, 66, 236, 0.5);
+        }
+        #food_stickers {
+            background-color: rgba(255, 159, 69, 0.5);
+        }
+        #emoji_stickers {
+            background-color: rgba(247, 255, 88, 0.5);
+        }
+        #sanrio_stickers {
+            background-color: rgba(255, 70, 86, 0.5);
+        }
+        #meme_stickers {
+            background-color: rgba(92, 114, 255, 0.5);
+        }
+        #y2k_stickers {
+            background-color: rgb(255, 255, 255);
+        }
+        #gaming_stickers {
+            background-color: rgba(130, 255, 92, 0.5);
+        }
+        #anime_stickers {
+            background-color: rgba(255, 131, 43, 0.5);
+        }
+        #holiday_stickers {
+            background-color: rgba(255, 40, 40, 0.5);
         }
 
 
 
-
-
         .stickers {
-            z-index: -1;
+            z-index: -5;
         }
         #logo {
             scale: 0.1;
@@ -102,7 +153,7 @@
             position: fixed;
             top: -10%;
             left: 0;
-            z-index: -2;
+            z-index: -6;
         }
         #sticker3 {
             scale: 0.5;
@@ -110,7 +161,7 @@
             top: 25%;
             left: 0;
             transform: rotate(15deg);
-            z-index: -1;
+            z-index: -5;
         }
         #sticker4 {
             scale: 0.5;
@@ -162,7 +213,100 @@
             <a href="vocaloid_stickers.html">
                 <div id="vocaloid_stickers" class="categories">
                     <image src="miku2.jpg" class="images" id="miku"></image>
-                    <div id="desc1" class="descs">Vocaloids</div>
+                    <div id="desc1" class="descs">
+                        <div id="header1" class="headers">Virtual Idols</div>
+                        <div id="detail1" class="details">Famous internet idols such as Hatsune Miku and Kasane Teto!</div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="car_stickers.html">
+                <div id="car_stickers" class="categories">
+                    <image id="car_image" class="images" src="rx7_2.jpg"></image>
+                    <div id="cars_desc" class="descs">
+                        <div id="header2" class="headers">Cars</div>
+                        <div id="detail2" class="details">Variety of cars such as JDM & ADM, Supercars, and Hypercars!</div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="food_stickers.html">
+                <div id="food_stickers" class="categories">
+                    <image id="food_image" class="images" src="hamubrger.jpg"></image>
+                    <div id="food_desc" class="descs">
+                        <div id="header3" class="headers">Food</div>
+                        <div id="detail3" class="details">Multitude of different foods like fast food and exotic!</div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="emoji_stickers.html">
+                <div id="emoji_stickers" class="categories">
+                    <image id="emoji_image" class="image" src="emoji.jpg"></image>
+                    <div id="emoji_desc" class="desc">
+                        <div id="header4" class="headers">Emojis</div>
+                        <div id="detail4" class="details">Featuring the most used emojis on the internet!</div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="sanrio_stickers.html">
+                <div id="sanrio_stickers" class="categories">
+                    <image src="hellokitty.jpg" id="sanrio_image" class="image"></image>
+                    <div id="sanrio_desc" class="desc">
+                        <div id="header5" class="headers">Sanrio</div>
+                        <div id="detail5" class="details">View Sanrio stickers featuring Hello Kitty and Kuromi!</div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="meme_stickers.html">
+                <div id="meme_stickers" class="categories">
+                    <image src="ishowspeed.jpg" id="meme_image" class="image"></image>
+                    <div id="meme_desc" class="desc">
+                        <div id="header6" class="headers">Memes</div>
+                        <div id="detail6" class="details">Search for your favorite meme to keep as a sticker!</div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="y2k_stickers.html">
+                <div id="y2k_stickers" class="categories">
+                    <image src="y2k.jpg" id="y2k_image" class="image"></image>
+                    <div id="y2k_desc" class="desc">
+                        <div id="header7" class="headers">Y2K</div>
+                        <div id="detail7" class="details">Find your favorite Y2K stickers here!</div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="gaming_stickers.html">
+                <div id="gaming_stickers" class="categories">
+                    <image src="minecraft.png" id="gaming_image" class="image"></image>
+                    <div id="gaming_desc" class="desc">
+                        <div id="header8" class="headers">Video Games</div>
+                        <div id="detail8" class="details">Famous video game characters and designs converted into stickers!</div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="anime_stickers.html">
+                <div id="anime_stickers" class="categories">
+                    <image src="anime.jpg" id="anime_image" class="image"></image>
+                    <div id="anime_desc" class="desc">
+                        <div id="header9" class="headers">Anime</div>
+                        <div id="detail9" class="details">Browse stickers of your favorite anime here!</div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="holiday_stickers.html">
+                <div id="holiday_stickers" class="categories">
+                    <image src="holiday.jpg" id="holiday_image" class="image"></image>
+                    <div id="holiday_desc" class="desc">
+                        <div id="header10" class="headers">Holidays</div>
+                        <div id="detail10" class="details">Flash your holiday spirit with holiday stickers!</div>
+                    </div>
                 </div>
             </a>
         </div>
